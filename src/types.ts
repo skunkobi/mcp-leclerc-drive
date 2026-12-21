@@ -34,7 +34,7 @@ export interface CartItem {
 
 export interface Cart {
   items: CartItem[];
-  /** Number of distinct lines in the cart. */
+  /** Total quantity in the cart (units, as Leclerc counts it), not distinct lines. */
   itemCount: number;
   /** Sum of all line totals, in euros. */
   total: number;

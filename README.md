@@ -27,6 +27,7 @@ E.Leclerc Drive has no public API. Today the only way to automate it is browser 
 - [x] All 8 tools validated end-to-end against the live store
 - [x] Runtime store selection with persistence (`find_stores` / `set_store`)
 - [x] **v0.3: DataDome-proof via real-Chrome CDP driving** (beats active bot-challenge that killed cookie-replay) ✅
+- [x] v0.3.1: stores served from another `fdN` host now work ([#1](https://github.com/skunkobi/mcp-leclerc-drive/issues/1)), and the first call after an idle period recovers by itself ([#2](https://github.com/skunkobi/mcp-leclerc-drive/issues/2)). Fixes by [Luca Borruto](https://github.com/lborruto/mcp-leclerc-drive), diagnosed by viccharp and ReVeNGeR83.
 - [x] Published to npm + MCP registry
 - [ ] Checkout / delivery-slot booking
 
